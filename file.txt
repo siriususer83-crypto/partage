@@ -23,3 +23,29 @@ document d'une stagiaire venant d'une structure quelconque comme l'ANPE (stage)
 Au niveau de l'historique de vente le bouton edit renvoie une page blanche.
 
 On doit pouvoir annuler une vente qu'on n'a pas encore payée !
+
+les bon d'exécution sont fournie par les clients.
+
+les référencement entre les tables il faut utilisé la dernière version de php qui fait bien les référencement.
+
+TVA 18%
+
+aucune remise mais éventuellement. la remise sur un projet se fait en pourcentage si par exemple le projet est à un million et la remise est à 10% et en suite sur le reste on tape le tva
+
+les type de paiement espèce et chèque
+
+pas de durée d'un devis
+
+utilisé les le dollar et l'euro
+
+on ne définit pas les prestation on est libre de donnée prestation pour type de service rendu
+
+un devis accepté devient un contrat et un projet
+
+relance à voir
+
+archivage indéfini
+
+taille 20 mo customizable dans le back office
+
+priorité et confidentialité tout est décidé par la boite Sirius Digital.
