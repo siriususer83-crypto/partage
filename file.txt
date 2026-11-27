@@ -18,3 +18,6 @@ document de précise de service !
 
 
 document d'une stagiaire venant d'une structure quelconque comme l'ANPE (stage)
+
+
+Au niveau de l'historique de vente le bouton edit renvoie une page blanche.
