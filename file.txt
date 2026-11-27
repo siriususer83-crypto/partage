@@ -21,3 +21,5 @@ document d'une stagiaire venant d'une structure quelconque comme l'ANPE (stage)
 
 
 Au niveau de l'historique de vente le bouton edit renvoie une page blanche.
+
+On doit pouvoir annuler une vente qu'on n'a pas encore payée !
